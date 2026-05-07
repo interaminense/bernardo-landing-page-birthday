@@ -1,0 +1,6 @@
+.playwright-mcp/
+*.log
+check-*.png
+hero-check.png
+section-*.png
+fullpage-desktop.png
